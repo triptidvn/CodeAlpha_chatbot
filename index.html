@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FAQ Chatbot</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <div class="bot-avatar">🤖</div>
+      <div>
+        <h1>FAQ Bot</h1>
+        <p>Ask me about orders, shipping, returns &amp; more</p>
+      </div>
+    </div>
+
+    <div class="chat-window" id="chat-window">
+      <div class="message bot">
+        <div class="bubble">Hey there! Ask me anything about orders, shipping, returns, or payments and I'll do my best to help.</div>
+      </div>
+    </div>
+
+    <form class="chat-input" id="chat-form" autocomplete="off">
+      <input type="text" id="user-input" placeholder="Type your question..." autofocus />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

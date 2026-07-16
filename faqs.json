@@ -1,0 +1,127 @@
+[
+  {
+    "question": "What are your business hours?",
+    "answer": "Our customer support team is available Monday through Saturday, 9 AM to 8 PM. We are closed on Sundays and public holidays.",
+    "tags": ["hours", "timing", "support"]
+  },
+  {
+    "question": "How can I track my order?",
+    "answer": "You can track your order by logging into your account and visiting the 'My Orders' section. You'll also receive a tracking link via email and SMS once your order is shipped.",
+    "tags": ["order", "tracking", "shipping"]
+  },
+  {
+    "question": "What is your return policy?",
+    "answer": "We offer a 30-day return policy on most items. Products must be unused, in their original packaging, and accompanied by the receipt or proof of purchase.",
+    "tags": ["return", "refund", "policy"]
+  },
+  {
+    "question": "How do I get a refund?",
+    "answer": "Once we receive and inspect your returned item, we will notify you of the approval status. Approved refunds are processed within 5-7 business days to your original payment method.",
+    "tags": ["refund", "return", "money"]
+  },
+  {
+    "question": "Do you offer international shipping?",
+    "answer": "Yes, we ship to over 50 countries worldwide. International shipping costs and delivery times vary depending on the destination and are calculated at checkout.",
+    "tags": ["shipping", "international", "delivery"]
+  },
+  {
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery within the country takes 3-5 business days. Express delivery is available at checkout and typically takes 1-2 business days.",
+    "tags": ["delivery", "shipping", "time"]
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept credit/debit cards, PayPal, UPI, net banking, and cash on delivery for eligible locations.",
+    "tags": ["payment", "checkout", "billing"]
+  },
+  {
+    "question": "Is it safe to use my credit card on your website?",
+    "answer": "Yes, our website uses industry-standard SSL encryption to protect your payment information. We do not store your full card details on our servers.",
+    "tags": ["payment", "security", "credit card"]
+  },
+  {
+    "question": "How do I create an account?",
+    "answer": "Click on the 'Sign Up' button at the top right corner of the homepage, then enter your name, email address, and a password to create your account.",
+    "tags": ["account", "signup", "registration"]
+  },
+  {
+    "question": "I forgot my password. How do I reset it?",
+    "answer": "Click 'Forgot Password' on the login page, enter your registered email address, and follow the instructions sent to your inbox to reset your password.",
+    "tags": ["password", "account", "login"]
+  },
+  {
+    "question": "How can I cancel my order?",
+    "answer": "You can cancel your order within 1 hour of placing it by going to 'My Orders' and selecting 'Cancel Order'. After this window, the order may already be processing and cannot be cancelled.",
+    "tags": ["cancel", "order"]
+  },
+  {
+    "question": "Can I change my shipping address after placing an order?",
+    "answer": "You can update your shipping address within 1 hour of placing the order by contacting customer support. After that, the address cannot be changed as the order enters processing.",
+    "tags": ["address", "shipping", "order"]
+  },
+  {
+    "question": "Do you offer discounts for bulk orders?",
+    "answer": "Yes, we offer special pricing for bulk and wholesale orders. Please contact our sales team through the 'Business Inquiries' page for a custom quote.",
+    "tags": ["discount", "bulk", "wholesale"]
+  },
+  {
+    "question": "How do I apply a coupon code?",
+    "answer": "At checkout, enter your coupon code in the 'Promo Code' field and click 'Apply'. The discount will be reflected in your order total before payment.",
+    "tags": ["coupon", "discount", "checkout"]
+  },
+  {
+    "question": "What should I do if I received a damaged product?",
+    "answer": "We're sorry for the inconvenience. Please contact support within 48 hours of delivery with photos of the damaged item, and we'll arrange a free replacement or full refund.",
+    "tags": ["damaged", "product", "replacement"]
+  },
+  {
+    "question": "How do I contact customer support?",
+    "answer": "You can reach us via live chat on our website, email at support@example.com, or by calling our helpline at 1-800-123-4567 during business hours.",
+    "tags": ["contact", "support", "help"]
+  },
+  {
+    "question": "Do you have a mobile app?",
+    "answer": "Yes, our mobile app is available for free download on both the Apple App Store and Google Play Store, offering the full shopping experience with exclusive app-only deals.",
+    "tags": ["app", "mobile", "download"]
+  },
+  {
+    "question": "Can I exchange a product for a different size?",
+    "answer": "Yes, size exchanges are free within 30 days of delivery, subject to stock availability. Initiate an exchange request from the 'My Orders' section.",
+    "tags": ["exchange", "size", "return"]
+  },
+  {
+    "question": "Is cash on delivery available?",
+    "answer": "Cash on delivery is available for orders under a certain value in select locations. You can check availability by entering your pincode on the product page.",
+    "tags": ["cash on delivery", "payment", "cod"]
+  },
+  {
+    "question": "How do I delete my account?",
+    "answer": "To delete your account, go to Account Settings, scroll to the bottom, and click 'Delete Account'. This action is permanent and will remove all your saved data.",
+    "tags": ["account", "delete", "privacy"]
+  },
+  {
+    "question": "Do you provide gift wrapping?",
+    "answer": "Yes, gift wrapping is available for a small additional fee. You can select this option at checkout before completing your purchase.",
+    "tags": ["gift", "wrapping", "checkout"]
+  },
+  {
+    "question": "What is your warranty policy?",
+    "answer": "Most electronic products come with a manufacturer's warranty ranging from 6 months to 2 years. Warranty details are listed on each product's page.",
+    "tags": ["warranty", "guarantee", "electronics"]
+  },
+  {
+    "question": "Can I order over the phone?",
+    "answer": "Currently we only accept orders through our website and mobile app to ensure accurate order tracking and secure payment processing.",
+    "tags": ["order", "phone", "website"]
+  },
+  {
+    "question": "How do I unsubscribe from marketing emails?",
+    "answer": "Click the 'Unsubscribe' link at the bottom of any marketing email, or manage your email preferences from the Account Settings page.",
+    "tags": ["unsubscribe", "email", "marketing"]
+  },
+  {
+    "question": "Do you match prices with competitors?",
+    "answer": "We occasionally offer price matching on select items. Contact our support team with a link to the competitor's listing and we'll review your request.",
+    "tags": ["price match", "discount", "pricing"]
+  }
+]
