@@ -105,5 +105,4 @@ flask, nltk, scikit-learn, numpy
 Intent classification, voice-based interaction, database-backed FAQ storage, deep learning-based response matching, multi-language support, context-aware multi-turn conversations.
 
 ## Author
-
-Hreetik, CodeAlpha Python Programming Internship
+Tripti
